@@ -6,6 +6,8 @@
         "MYSQL_HOST" : "localhost",
         "MYSQL_PORT" : 3306,
 
-        "JWT_KEY" : "REMOVED"
+        "JWT_KEY" : "REMOVED",
+        
+        "URL_API": "localhost:3000/"
     }
 }

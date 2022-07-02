@@ -1,13 +1,13 @@
 {
     "env" : {
-        "MYSQL_USER" : "root",
-        "MYSQL_PASSWORD" : "",
-        "MYSQL_DATABASE" : "naja-db",
-        "MYSQL_HOST" : "localhost",
+        "MYSQL_USER" : "REMOVED",
+        "MYSQL_PASSWORD" : "REMOVED",
+        "MYSQL_DATABASE" : "uq5ens43vefj6udx",
+        "MYSQL_HOST" : "REMOVED",
         "MYSQL_PORT" : 3306,
 
         "JWT_KEY" : "REMOVED",
         
-        "URL_API": "localhost:3000/"
+        "URL_API": "https://rest-api-brn.herokuapp.com/"
     }
 }

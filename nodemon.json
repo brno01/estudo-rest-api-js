@@ -1,0 +1,13 @@
+{
+    "env" : {
+        "MYSQL_USER" : "REMOVED",
+        "MYSQL_PASSWORD" : "REMOVED",
+        "MYSQL_DATABASE" : "uq5ens43vefj6udx",
+        "MYSQL_HOST" : "REMOVED",
+        "MYSQL_PORT" : 3306,
+
+        "JWT_KEY" : "",
+        
+        "URL_API": "https://rest-api-brn.herokuapp.com/"
+    }
+}
